@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 9fc6312e-dfb4-4299-8d12-dead4f8eec68
+
+localResources:
+  collections:
+    - ../tests/postman/BrewLite A1 – Kiểm thử API theo task
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../tests/postman/BrewLite A1 – Kiểm thử API theo task: d2821da3-cf94-4f56-8969-3d606d75c340
